@@ -21,10 +21,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=themuneeeb&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=themuneeeb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</p>
-
 ---
 
 ## 👨‍💻 About Me
