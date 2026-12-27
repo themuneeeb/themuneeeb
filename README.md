@@ -4,7 +4,7 @@
 
 Building intelligent, scalable products by combining full-stack engineering with production-grade AI systems.
 
-[![Email](https://img.shields.io/badge/Email-imuneeb2004@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imuneeb2004@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imuneeb2004@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/themuneeeb)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-muneebb)
 
@@ -12,7 +12,7 @@ Building intelligent, scalable products by combining full-stack engineering with
 
 ## 📊 Contribution Activity
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=themuneeeb&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=themuneeeb&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -56,10 +56,10 @@ My experience spans designing AI-powered applications, building Retrieval-Augmen
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-333333?style=for-the-badge&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-333333?style=for-the-badge)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
@@ -85,11 +85,11 @@ My experience spans designing AI-powered applications, building Retrieval-Augmen
 
 ### 🧠 AI Frameworks & Vector Databases
 
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge)
 
 ### Databases
 
@@ -116,15 +116,15 @@ My experience spans designing AI-powered applications, building Retrieval-Augmen
 **AI Engineering Toolbox**
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=flat-square&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B46C1?style=flat-square)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-333333?style=flat-square&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-333333?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
 
 ---
 
